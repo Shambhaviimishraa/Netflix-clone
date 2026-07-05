@@ -12,7 +12,7 @@ body {
 
 main {
     height: 100vh;
-    background-image: url("images/background.jpg");
+    background-image: url("Images/background.jpg");
     background-color: #b11919;
     background-position: center center;
     position: relative;
